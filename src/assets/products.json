@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Round Eyeglasses",
+    "price": 1999,
+    "image": "https://via.placeholder.com/300x200.png?text=Eyeglass+1"
+  },
+  {
+    "id": 2,
+    "name": "Modern Square Sunglasses",
+    "price": 2499,
+    "image": "https://via.placeholder.com/300x200.png?text=Sunglass+2"
+  },
+  {
+    "id": 3,
+    "name": "Premium Titanium Frame",
+    "price": 4999,
+    "image": "https://via.placeholder.com/300x200.png?text=Frame+3"
+  }
+]
